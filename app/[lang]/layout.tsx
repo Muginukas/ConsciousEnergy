@@ -11,6 +11,9 @@ import InstallPrompt from '@/components/pwa/InstallPrompt'
 
 // Fonts are self-hosted (app/fonts, OFL-licensed variable fonts subset to
 // Latin + Latin Extended) so builds never depend on fetching Google Fonts.
+// Cormorant-var.woff2 is patched (OFL permits modification): the lowercase
+// caron in č š ž ě ň ř ǧ was a tall, narrow "v" that floated far above the
+// letter; it now uses the capital-letter caron shape, narrowed and lowered.
 const cormorant = localFont({
   src: '../fonts/Cormorant-var.woff2',
   weight: '300 700',
